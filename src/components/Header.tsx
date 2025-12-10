@@ -87,14 +87,14 @@ const Header = () => {
                 key={item.href}
                 href={isVitrinePage ? `/${item.href}` : item.href}
                 onClick={(e) => handleNavClick(e, item.href)}
-                className="font-medium transition-colors text-primary hover:text-accent"
+                className="font-semibold transition-colors text-primary hover:text-accent"
               >
                 {item.label}
               </a>
             ))}
             <Link
               to="/vitrine"
-              className="font-medium transition-colors text-primary hover:text-accent"
+              className="font-semibold transition-colors text-primary hover:text-accent"
             >
               Vitrine
             </Link>
@@ -119,7 +119,7 @@ const Header = () => {
                   key={item.href}
                   href={isVitrinePage ? `/${item.href}` : item.href}
                   onClick={(e) => handleNavClick(e, item.href)}
-                  className="py-3 px-4 font-medium text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
+                  className="py-3 px-4 font-semibold text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
                 >
                   {item.label}
                 </a>
@@ -127,7 +127,7 @@ const Header = () => {
               <Link
                 to="/vitrine"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="py-3 px-4 font-medium text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
+                className="py-3 px-4 font-semibold text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
               >
                 Vitrine
               </Link>
