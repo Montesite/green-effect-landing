@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-forest"
+      className="relative min-h-[115vh] flex items-center justify-center overflow-hidden bg-forest"
     >
       {/* Video Background */}
       <video
