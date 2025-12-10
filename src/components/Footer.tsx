@@ -1,4 +1,4 @@
-import { Leaf, Phone, Mail, MapPin, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, Instagram } from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -19,13 +19,12 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 bg-primary-foreground/10 rounded-xl flex items-center justify-center">
-                <Leaf size={24} className="text-accent" />
-              </div>
-              <span className="font-heading font-bold text-2xl">
-                Green Effect
-              </span>
+            <div className="flex items-center mb-4">
+              <img
+                src="/logo-green-effect.png"
+                alt="Green Effect Logo"
+                className="h-20 w-auto"
+              />
             </div>
             <p className="text-primary-foreground/70 mb-4 max-w-md">
               Fertilizantes inovadores e ecológicos que fortalecem o solo, impulsionam a produção e respeitam o meio ambiente.

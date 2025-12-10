@@ -49,20 +49,13 @@ const Header = () => {
               e.preventDefault();
               scrollToSection("#inicio");
             }}
-            className="flex items-center gap-3"
+            className="flex items-center"
           >
             <img
               src="/logo-green-effect.png"
               alt="Green Effect Logo"
-              className="h-12 w-auto"
+              className="h-16 md:h-20 w-auto"
             />
-            <span
-              className={`font-heading font-bold text-xl hidden sm:block transition-colors ${
-                isScrolled ? "text-foreground" : "text-primary-foreground"
-              }`}
-            >
-              Green Effect
-            </span>
           </a>
 
           {/* Desktop Navigation */}
