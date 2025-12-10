@@ -23,7 +23,7 @@ const Footer = () => {
               <img
                 src="/logo-green-effect.png"
                 alt="Green Effect Logo"
-                className="h-20 w-auto"
+                className="h-[104px] w-auto"
               />
             </div>
             <p className="text-primary-foreground/70 mb-4 max-w-md">

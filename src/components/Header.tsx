@@ -60,7 +60,7 @@ const Header = () => {
               <img
                 src="/logo-green-effect.png"
                 alt="Green Effect Logo"
-                className="h-16 md:h-20 w-auto"
+                className="h-20 md:h-[104px] w-auto"
               />
             </Link>
           ) : (
@@ -75,7 +75,7 @@ const Header = () => {
               <img
                 src="/logo-green-effect.png"
                 alt="Green Effect Logo"
-                className="h-16 md:h-20 w-auto"
+                className="h-20 md:h-[104px] w-auto"
               />
             </a>
           )}
