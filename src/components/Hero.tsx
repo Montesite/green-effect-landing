@@ -21,16 +21,9 @@ const Hero = () => {
       <div className="absolute inset-0 bg-gradient-to-b from-forest/70 via-forest/60 to-forest/80" />
 
       <div className="container-custom relative z-10 pt-20">
-        <div className="flex flex-col items-center text-center px-4 md:px-8">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 bg-primary-foreground/10 backdrop-blur-sm border border-primary-foreground/20 rounded-full px-4 py-2 mb-8 animate-fadeUp">
-            <span className="text-primary-foreground text-sm font-medium">
-              🌿 Agricultura sustentável
-            </span>
-          </div>
-
+      <div className="flex flex-col items-center text-center px-4 md:px-8">
           {/* H1 - Company Name */}
-          <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-extrabold text-primary-foreground mb-6 animate-fadeUp" style={{ animationDelay: "0.1s" }}>
+          <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-extrabold text-primary-foreground mb-6 animate-fadeUp">
             Green Effect
           </h1>
 
