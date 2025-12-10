@@ -23,9 +23,9 @@ const Hero = () => {
       <div className="container-custom relative z-10 -mt-16">
       <div className="flex flex-col items-center text-center px-4 md:px-8">
           {/* H1 - Company Name */}
-          <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-extrabold text-primary-foreground mb-6 animate-fadeUp inline-flex items-center gap-2">
+          <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-extrabold text-primary-foreground mb-6 animate-fadeUp inline-flex items-center">
             Green Effect
-            <img src="/greeneffect-folha.png" alt="Folha" className="h-12 md:h-16 lg:h-20 w-auto" />
+            <img src="/greeneffect-folha.png" alt="Folha" className="h-16 md:h-24 lg:h-32 w-auto -ml-2 md:-ml-4" />
           </h1>
 
           {/* H2 - Description */}
