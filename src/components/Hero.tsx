@@ -1,46 +1,31 @@
-import { Leaf, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{ background: "var(--gradient-hero)" }}
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-forest"
     >
-      {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-10">
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-          }}
-        />
-      </div>
+      {/* Video Background */}
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute inset-0 w-full h-full object-cover"
+      >
+        <source src="/videos/hero-background.mp4" type="video/mp4" />
+      </video>
 
-      {/* Floating Leaves */}
-      <div className="absolute top-20 left-10 animate-float opacity-20">
-        <Leaf size={80} className="text-primary-foreground" />
-      </div>
-      <div
-        className="absolute bottom-32 right-16 animate-float opacity-20"
-        style={{ animationDelay: "1s" }}
-      >
-        <Leaf size={60} className="text-primary-foreground rotate-45" />
-      </div>
-      <div
-        className="absolute top-1/3 right-1/4 animate-float opacity-15"
-        style={{ animationDelay: "2s" }}
-      >
-        <Leaf size={40} className="text-primary-foreground -rotate-12" />
-      </div>
+      {/* Dark Overlay for text legibility */}
+      <div className="absolute inset-0 bg-gradient-to-b from-forest/70 via-forest/60 to-forest/80" />
 
       <div className="container-custom relative z-10 pt-20">
         <div className="flex flex-col items-center text-center px-4 md:px-8">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-primary-foreground/10 backdrop-blur-sm border border-primary-foreground/20 rounded-full px-4 py-2 mb-8 animate-fadeUp">
-            <Leaf size={16} className="text-accent" />
             <span className="text-primary-foreground text-sm font-medium">
-              Agricultura sustentável
+              🌿 Agricultura sustentável
             </span>
           </div>
 
