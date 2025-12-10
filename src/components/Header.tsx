@@ -1,9 +1,12 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const isVitrinePage = location.pathname === "/vitrine";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -32,10 +35,19 @@ const Header = () => {
     setIsMobileMenuOpen(false);
   };
 
+  const handleNavClick = (e: React.MouseEvent, href: string) => {
+    if (isVitrinePage) {
+      // Navigate to home page with anchor
+      return; // Let the default link behavior work
+    }
+    e.preventDefault();
+    scrollToSection(href);
+  };
+
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+      className={`fixed top-0 left-0 right-0 z-50 h-20 transition-all duration-300 ${
+        isScrolled || isVitrinePage
           ? "bg-background/95 backdrop-blur-md shadow-soft"
           : "bg-transparent"
       }`}
@@ -43,44 +55,49 @@ const Header = () => {
       <div className="container-custom">
         <nav className="flex items-center justify-between h-20 px-4 md:px-8">
           {/* Logo */}
-          <a
-            href="#inicio"
-            onClick={(e) => {
-              e.preventDefault();
-              scrollToSection("#inicio");
-            }}
-            className="flex items-center"
-          >
-            <img
-              src="/logo-green-effect.png"
-              alt="Green Effect Logo"
-              className="h-16 md:h-20 w-auto"
-            />
-          </a>
+          {isVitrinePage ? (
+            <Link to="/" className="flex items-center">
+              <img
+                src="/logo-green-effect.png"
+                alt="Green Effect Logo"
+                className="h-16 md:h-20 w-auto"
+              />
+            </Link>
+          ) : (
+            <a
+              href="#inicio"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection("#inicio");
+              }}
+              className="flex items-center"
+            >
+              <img
+                src="/logo-green-effect.png"
+                alt="Green Effect Logo"
+                className="h-16 md:h-20 w-auto"
+              />
+            </a>
+          )}
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
             {navItems.map((item) => (
               <a
                 key={item.href}
-                href={item.href}
-                onClick={(e) => {
-                  e.preventDefault();
-                  scrollToSection(item.href);
-                }}
+                href={isVitrinePage ? `/${item.href}` : item.href}
+                onClick={(e) => handleNavClick(e, item.href)}
                 className="font-medium transition-colors text-primary hover:text-accent"
               >
                 {item.label}
               </a>
             ))}
-            <a
-              href="https://greeneffect.egestor.com.br/vitrine/"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/vitrine"
               className="font-medium transition-colors text-primary hover:text-accent"
             >
               Vitrine
-            </a>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -100,24 +117,20 @@ const Header = () => {
               {navItems.map((item) => (
                 <a
                   key={item.href}
-                  href={item.href}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    scrollToSection(item.href);
-                  }}
+                  href={isVitrinePage ? `/${item.href}` : item.href}
+                  onClick={(e) => handleNavClick(e, item.href)}
                   className="py-3 px-4 font-medium text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
                 >
                   {item.label}
                 </a>
               ))}
-              <a
-                href="https://greeneffect.egestor.com.br/vitrine/"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                to="/vitrine"
+                onClick={() => setIsMobileMenuOpen(false)}
                 className="py-3 px-4 font-medium text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
               >
                 Vitrine
-              </a>
+              </Link>
             </div>
           </div>
         )}

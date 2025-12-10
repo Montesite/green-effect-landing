@@ -62,9 +62,7 @@ const Footer = () => {
               ))}
               <li>
                 <a
-                  href="https://greeneffect.egestor.com.br/vitrine/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/vitrine"
                   className="text-primary-foreground/70 hover:text-accent transition-colors"
                 >
                   Vitrine
