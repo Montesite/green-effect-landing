@@ -34,7 +34,7 @@ const Hero = () => {
           </h2>
 
           {/* Slogan */}
-          <p className="text-lg md:text-xl text-accent font-semibold italic mb-10 animate-fadeUp" style={{ animationDelay: "0.3s" }}>
+          <p className="text-lg md:text-xl text-primary-foreground font-semibold italic mb-10 animate-fadeUp" style={{ animationDelay: "0.3s" }}>
             "Cultivando soluções, colhendo resultados!"
           </p>
 
