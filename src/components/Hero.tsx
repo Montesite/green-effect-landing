@@ -20,7 +20,7 @@ const Hero = () => {
       {/* Dark Overlay for text legibility */}
       <div className="absolute inset-0 bg-gradient-to-b from-forest/70 via-forest/60 to-forest/80" />
 
-      <div className="container-custom relative z-10 pt-20">
+      <div className="container-custom relative z-10 -mt-16">
       <div className="flex flex-col items-center text-center px-4 md:px-8">
           {/* H1 - Company Name */}
           <h1 className="font-heading text-5xl md:text-7xl lg:text-8xl font-extrabold text-primary-foreground mb-6 animate-fadeUp">
