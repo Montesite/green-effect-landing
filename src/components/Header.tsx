@@ -68,9 +68,7 @@ const Header = () => {
                   e.preventDefault();
                   scrollToSection(item.href);
                 }}
-                className={`font-medium transition-colors hover:text-accent ${
-                  isScrolled ? "text-primary" : "text-primary-foreground"
-                }`}
+                className="font-medium transition-colors text-primary hover:text-accent"
               >
                 {item.label}
               </a>
@@ -88,9 +86,7 @@ const Header = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className={`lg:hidden p-2 transition-colors ${
-              isScrolled ? "text-primary" : "text-primary-foreground"
-            }`}
+            className="lg:hidden p-2 transition-colors text-primary"
             aria-label={isMobileMenuOpen ? "Fechar menu" : "Abrir menu"}
           >
             {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
