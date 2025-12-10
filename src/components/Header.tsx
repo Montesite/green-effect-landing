@@ -49,13 +49,9 @@ const Header = () => {
               e.preventDefault();
               scrollToSection("#inicio");
             }}
-            className="flex items-center"
+            className="font-heading font-bold text-xl text-primary hover:text-accent transition-colors"
           >
-            <img
-              src="/logo-green-effect.png"
-              alt="Green Effect Logo"
-              className="h-16 md:h-20 w-auto"
-            />
+            Green Effect
           </a>
 
           {/* Desktop Navigation */}

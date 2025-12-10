@@ -19,13 +19,9 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center mb-4">
-              <img
-                src="/logo-green-effect.png"
-                alt="Green Effect Logo"
-                className="h-20 w-auto"
-              />
-            </div>
+            <h3 className="font-heading font-bold text-2xl mb-4 text-accent">
+              Green Effect
+            </h3>
             <p className="text-primary-foreground/70 mb-4 max-w-md">
               Fertilizantes inovadores e ecológicos que fortalecem o solo, impulsionam a produção e respeitam o meio ambiente.
             </p>
