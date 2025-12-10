@@ -77,7 +77,7 @@ const Header = () => {
               href="https://greeneffect.egestor.com.br/vitrine/"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-primary"
+              className="font-medium transition-colors text-primary hover:text-accent"
             >
               Vitrine
             </a>
@@ -114,7 +114,7 @@ const Header = () => {
                 href="https://greeneffect.egestor.com.br/vitrine/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary mt-4 text-center"
+                className="py-3 px-4 font-medium text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
               >
                 Vitrine
               </a>
