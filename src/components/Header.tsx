@@ -69,7 +69,7 @@ const Header = () => {
                   scrollToSection(item.href);
                 }}
                 className={`font-medium transition-colors hover:text-accent ${
-                  isScrolled ? "text-foreground" : "text-primary-foreground"
+                  isScrolled ? "text-primary" : "text-primary-foreground"
                 }`}
               >
                 {item.label}
@@ -89,7 +89,7 @@ const Header = () => {
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className={`lg:hidden p-2 transition-colors ${
-              isScrolled ? "text-foreground" : "text-primary-foreground"
+              isScrolled ? "text-primary" : "text-primary-foreground"
             }`}
             aria-label={isMobileMenuOpen ? "Fechar menu" : "Abrir menu"}
           >
@@ -109,7 +109,7 @@ const Header = () => {
                     e.preventDefault();
                     scrollToSection(item.href);
                   }}
-                  className="py-3 px-4 font-medium text-foreground hover:text-accent hover:bg-secondary rounded-lg transition-colors"
+                  className="py-3 px-4 font-medium text-primary hover:text-accent hover:bg-secondary rounded-lg transition-colors"
                 >
                   {item.label}
                 </a>
