@@ -76,9 +76,7 @@ const Products = () => {
                 </ul>
 
                 <a
-                  href="https://greeneffect.egestor.com.br/vitrine/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/vitrine"
                   className="inline-flex items-center gap-2 text-primary font-semibold hover:text-accent transition-colors"
                 >
                   Ver na vitrine
@@ -92,9 +90,7 @@ const Products = () => {
         {/* CTA */}
         <div className="text-center mt-12">
           <a
-            href="https://greeneffect.egestor.com.br/vitrine/"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/vitrine"
             className="btn-primary inline-flex items-center gap-2"
           >
             Acessar vitrine completa
