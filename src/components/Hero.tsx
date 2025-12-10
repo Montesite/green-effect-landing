@@ -50,9 +50,7 @@ const Hero = () => {
               <ArrowRight size={20} />
             </a>
             <a
-              href="https://greeneffect.egestor.com.br/vitrine/"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/vitrine"
               className="btn-hero-outline inline-flex items-center justify-center gap-2"
             >
               Conheça nossos produtos
